@@ -1,6 +1,6 @@
 set_project("xauat-c99-cpp11-guide")
 set_version("1.0.0")
-set_xmakever("2.9.0")
+set_xmakever("2.8.0")
 add_rules("mode.debug", "mode.release")
 
 -- 每个源文件都是独立练习，不能把多个main链接进同一个程序。
